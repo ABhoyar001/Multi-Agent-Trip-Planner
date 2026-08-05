@@ -1,0 +1,491 @@
+[
+  {
+    "source": "C001",
+    "destination": "C002",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 3,
+        "cost": 1200
+      },
+      {
+        "mode": "Bus",
+        "time": 4,
+        "cost": 500
+      },
+      {
+        "mode": "Train",
+        "time": 3.5,
+        "cost": 400
+      }
+    ]
+  },
+  {
+    "source": "C002",
+    "destination": "C004",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 4,
+        "cost": 1500
+      },
+      {
+        "mode": "Bus",
+        "time": 5,
+        "cost": 600
+      },
+      {
+        "mode": "Train",
+        "time": 4.5,
+        "cost": 450
+      }
+    ]
+  },
+  {
+    "source": "C004",
+    "destination": "C005",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 3,
+        "cost": 1000
+      },
+      {
+        "mode": "Bus",
+        "time": 4,
+        "cost": 450
+      }
+    ]
+  },
+  {
+    "source": "C005",
+    "destination": "C003",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 6,
+        "cost": 2200
+      },
+      {
+        "mode": "Train",
+        "time": 7,
+        "cost": 750
+      },
+      {
+        "mode": "Bus",
+        "time": 8,
+        "cost": 700
+      }
+    ]
+  },
+  {
+    "source": "C003",
+    "destination": "C016",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 6,
+        "cost": 2500
+      },
+      {
+        "mode": "Train",
+        "time": 8,
+        "cost": 800
+      },
+      {
+        "mode": "Flight",
+        "time": 1.5,
+        "cost": 4200
+      }
+    ]
+  },
+  {
+    "source": "C016",
+    "destination": "C017",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 4,
+        "cost": 1000
+      },
+      {
+        "mode": "Bus",
+        "time": 5,
+        "cost": 500
+      },
+      {
+        "mode": "Train",
+        "time": 4.5,
+        "cost": 450
+      }
+    ]
+  },
+  {
+    "source": "C017",
+    "destination": "C012",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 5,
+        "cost": 1800
+      },
+      {
+        "mode": "Bus",
+        "time": 6,
+        "cost": 700
+      },
+      {
+        "mode": "Train",
+        "time": 5.5,
+        "cost": 600
+      }
+    ]
+  },
+  {
+    "source": "C012",
+    "destination": "C013",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 4,
+        "cost": 900
+      },
+      {
+        "mode": "Bus",
+        "time": 5,
+        "cost": 450
+      },
+      {
+        "mode": "Train",
+        "time": 4.5,
+        "cost": 400
+      }
+    ]
+  },
+  {
+    "source": "C013",
+    "destination": "C001",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 5,
+        "cost": 1700
+      },
+      {
+        "mode": "Bus",
+        "time": 6,
+        "cost": 650
+      },
+      {
+        "mode": "Train",
+        "time": 5.5,
+        "cost": 600
+      },
+      {
+        "mode": "Flight",
+        "time": 1,
+        "cost": 3500
+      }
+    ]
+  },
+  {
+    "source": "C001",
+    "destination": "C006",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 10,
+        "cost": 3200
+      },
+      {
+        "mode": "Bus",
+        "time": 11,
+        "cost": 1200
+      },
+      {
+        "mode": "Train",
+        "time": 9,
+        "cost": 900
+      },
+      {
+        "mode": "Flight",
+        "time": 1.2,
+        "cost": 3800
+      }
+    ]
+  },
+  {
+    "source": "C006",
+    "destination": "C008",
+    "transport": [
+      {
+        "mode": "Bus",
+        "time": 10,
+        "cost": 1000
+      },
+      {
+        "mode": "Train",
+        "time": 11,
+        "cost": 900
+      },
+      {
+        "mode": "Flight",
+        "time": 1.3,
+        "cost": 3600
+      }
+    ]
+  },
+  {
+    "source": "C008",
+    "destination": "C009",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 6,
+        "cost": 2200
+      },
+      {
+        "mode": "Bus",
+        "time": 7,
+        "cost": 700
+      },
+      {
+        "mode": "Train",
+        "time": 6.5,
+        "cost": 650
+      },
+      {
+        "mode": "Flight",
+        "time": 1,
+        "cost": 3300
+      }
+    ]
+  },
+  {
+    "source": "C009",
+    "destination": "C018",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 11,
+        "cost": 3200
+      },
+      {
+        "mode": "Bus",
+        "time": 12,
+        "cost": 1000
+      },
+      {
+        "mode": "Train",
+        "time": 10,
+        "cost": 850
+      },
+      {
+        "mode": "Flight",
+        "time": 1.2,
+        "cost": 3900
+      }
+    ]
+  },
+  {
+    "source": "C007",
+    "destination": "C008",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 8,
+        "cost": 2400
+      },
+      {
+        "mode": "Bus",
+        "time": 9,
+        "cost": 900
+      },
+      {
+        "mode": "Train",
+        "time": 8.5,
+        "cost": 800
+      },
+      {
+        "mode": "Flight",
+        "time": 1.1,
+        "cost": 3600
+      }
+    ]
+  },
+  {
+    "source": "C007",
+    "destination": "C010",
+    "transport": [
+      {
+        "mode": "Train",
+        "time": 20,
+        "cost": 1400
+      },
+      {
+        "mode": "Flight",
+        "time": 2.2,
+        "cost": 5200
+      }
+    ]
+  },
+  {
+    "source": "C010",
+    "destination": "C011",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 5,
+        "cost": 1700
+      },
+      {
+        "mode": "Bus",
+        "time": 6,
+        "cost": 700
+      },
+      {
+        "mode": "Train",
+        "time": 5,
+        "cost": 600
+      }
+    ]
+  },
+  {
+    "source": "C010",
+    "destination": "C020",
+    "transport": [
+      {
+        "mode": "Car",
+        "time": 5,
+        "cost": 1600
+      },
+      {
+        "mode": "Bus",
+        "time": 6,
+        "cost": 650
+      },
+      {
+        "mode": "Train",
+        "time": 4.5,
+        "cost": 500
+      }
+    ]
+  },
+  {
+    "source": "C020",
+    "destination": "C019",
+    "transport": [
+      {
+        "mode": "Bus",
+        "time": 14,
+        "cost": 1500
+      },
+      {
+        "mode": "Flight",
+        "time": 1.5,
+        "cost": 4800
+      }
+    ]
+  },
+  {
+    "source": "C010",
+    "destination": "C015",
+    "transport": [
+      {
+        "mode": "Train",
+        "time": 8,
+        "cost": 700
+      },
+      {
+        "mode": "Bus",
+        "time": 9,
+        "cost": 800
+      },
+      {
+        "mode": "Flight",
+        "time": 1.2,
+        "cost": 3200
+      }
+    ]
+  },
+  {
+    "source": "C015",
+    "destination": "C014",
+    "transport": [
+      {
+        "mode": "Train",
+        "time": 12,
+        "cost": 950
+      },
+      {
+        "mode": "Flight",
+        "time": 2,
+        "cost": 4300
+      }
+    ]
+  },
+  {
+    "source": "C016",
+    "destination": "C007",
+    "transport": [
+      {
+        "mode": "Train",
+        "time": 10,
+        "cost": 900
+      },
+      {
+        "mode": "Flight",
+        "time": 1.5,
+        "cost": 4100
+      }
+    ]
+  },
+  {
+    "source": "C001",
+    "destination": "C010",
+    "transport": [
+      {
+        "mode": "Train",
+        "time": 16,
+        "cost": 1200
+      },
+      {
+        "mode": "Flight",
+        "time": 2,
+        "cost": 5000
+      }
+    ]
+  },
+  {
+    "source": "C008",
+    "destination": "C010",
+    "transport": [
+      {
+        "mode": "Train",
+        "time": 30,
+        "cost": 1800
+      },
+      {
+        "mode": "Flight",
+        "time": 2.5,
+        "cost": 5800
+      }
+    ]
+  },
+  {
+    "source": "C012",
+    "destination": "C010",
+    "transport": [
+      {
+        "mode": "Train",
+        "time": 13,
+        "cost": 1100
+      },
+      {
+        "mode": "Flight",
+        "time": 1.8,
+        "cost": 4300
+      }
+    ]
+  }
+]

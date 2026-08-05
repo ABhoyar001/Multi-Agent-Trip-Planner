@@ -1,0 +1,38 @@
+[
+  {
+    "preference": "Fastest Route",
+    "optimize": "time"
+  },
+  {
+    "preference": "Cheapest Route",
+    "optimize": "cost"
+  },
+  {
+    "preference": "Fewest Transfers",
+    "optimize": "transfers"
+  },
+  {
+    "preference": "No Flights",
+    "avoid_mode": "Flight"
+  },
+  {
+    "preference": "No Bus",
+    "avoid_mode": "Bus"
+  },
+  {
+    "preference": "No Train",
+    "avoid_mode": "Train"
+  },
+  {
+    "preference": "Eco Friendly",
+    "optimize": "eco_score"
+  },
+  {
+    "preference": "Luxury",
+    "optimize": "comfort"
+  },
+  {
+    "preference": "Balanced",
+    "optimize": "balanced"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "P001",
+    "name": "Fastest"
+  },
+  {
+    "id": "P002",
+    "name": "Cheapest"
+  },
+  {
+    "id": "P003",
+    "name": "Balanced"
+  },
+  {
+    "id": "P004",
+    "name": "Least Transfers"
+  },
+  {
+    "id": "P005",
+    "name": "Avoid Flights"
+  },
+  {
+    "id": "P006",
+    "name": "Avoid Trains"
+  }
+]

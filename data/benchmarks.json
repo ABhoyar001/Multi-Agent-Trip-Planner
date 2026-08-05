@@ -1,0 +1,29 @@
+[
+    {
+        "framework": "Google ADK",
+        "planning_time_ms": 0,
+        "agent_calls": 0,
+        "total_cost": 0,
+        "total_time_minutes": 0,
+        "transfers": 0,
+        "route_found": false
+    },
+    {
+        "framework": "CrewAI",
+        "planning_time_ms": 0,
+        "agent_calls": 0,
+        "total_cost": 0,
+        "total_time_minutes": 0,
+        "transfers": 0,
+        "route_found": false
+    },
+    {
+        "framework": "AutoGen",
+        "planning_time_ms": 0,
+        "agent_calls": 0,
+        "total_cost": 0,
+        "total_time_minutes": 0,
+        "transfers": 0,
+        "route_found": false
+    }
+]

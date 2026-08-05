@@ -1,0 +1,62 @@
+[
+  {
+    "from_mode": "Car",
+    "to_mode": "Bus",
+    "minimum_transfer_minutes": 10
+  },
+  {
+    "from_mode": "Car",
+    "to_mode": "Train",
+    "minimum_transfer_minutes": 20
+  },
+  {
+    "from_mode": "Car",
+    "to_mode": "Flight",
+    "minimum_transfer_minutes": 90
+  },
+  {
+    "from_mode": "Bus",
+    "to_mode": "Train",
+    "minimum_transfer_minutes": 25
+  },
+  {
+    "from_mode": "Bus",
+    "to_mode": "Flight",
+    "minimum_transfer_minutes": 90
+  },
+  {
+    "from_mode": "Bus",
+    "to_mode": "Car",
+    "minimum_transfer_minutes": 10
+  },
+  {
+    "from_mode": "Train",
+    "to_mode": "Bus",
+    "minimum_transfer_minutes": 20
+  },
+  {
+    "from_mode": "Train",
+    "to_mode": "Car",
+    "minimum_transfer_minutes": 15
+  },
+  {
+    "from_mode": "Train",
+    "to_mode": "Flight",
+    "minimum_transfer_minutes": 90
+  },
+  {
+    "from_mode": "Flight",
+    "to_mode": "Car",
+    "minimum_transfer_minutes": 45
+  },
+  {
+    "from_mode": "Flight",
+    "to_mode": "Bus",
+    "minimum_transfer_minutes": 45
+  },
+  {
+    "from_mode": "Flight",
+    "to_mode": "Train",
+    "minimum_transfer_minutes": 60
+  }
+]

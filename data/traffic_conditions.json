@@ -1,0 +1,18 @@
+[
+    {
+        "condition": "Light",
+        "time_multiplier": 1.0
+    },
+    {
+        "condition": "Moderate",
+        "time_multiplier": 1.15
+    },
+    {
+        "condition": "Heavy",
+        "time_multiplier": 1.35
+    },
+    {
+        "condition": "Severe",
+        "time_multiplier": 1.6
+    }
+]

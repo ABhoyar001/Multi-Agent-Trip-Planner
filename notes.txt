@@ -1,0 +1,154 @@
+Our Agents
+1. Planner Agent
+This is the "manager."
+Responsibilities:
+Understand user intent
+Decide which agents to invoke
+Combine results
+Produce the final response
+
+2. Route Discovery Agent
+This agent only discovers possible paths.
+
+3. Transport Agent
+For each leg:
+Mumbai → Goa
+Finds:
+Flight,Train,Bus,Taxi,Car
+with:
+duration,cost,availability
+
+4. Constraint Agent
+Applies rules such as:
+Budget,Max Transfers,Avoid Flights,Avoid Train,Fastest,Cheapest
+and filters unsuitable options.
+
+5. Graph Builder Agent
+Transforms route and transport options into a weighted graph.
+City A
+↓
+City B
+↓
+City C
+Each edge stores:
+cost,duration,transport type
+
+6. Evaluation Agent
+Scores every complete journey.
+For example:
+Journey A
+Score 95
+Journey B
+Score 82
+Journey C
+Score 74
+
+7. Recommendation Agent
+Creates a user-friendly explanation.
+Recommended Route
+Why
+Alternative
+Trade-offs
+
+A key ADK principle is that agents think, tools do.
+
+Service Responsibilities
+1. CityService
+Only responsible for cities.
+
+2. EdgeService
+Responsible for graph connections.
+
+3. ScheduleService
+Responsible for transport schedules.
+
+4. PreferenceService
+Loads
+Fastest,Balanced,Cheapest
+Returns weights.
+
+5. JourneyService
+This one is interesting.
+It doesn't read JSON.
+Instead it combines
+CityService+EdgeService+ScheduleService
+to build journeys.
+
+Google ADK:
+                    Streamlit
+                        │
+                        ▼
+                  Google ADK Planner
+                        │
+        ┌───────────────┼───────────────┐
+        ▼               ▼               ▼
+   Route Agent    Transport Agent   Evaluation Agent
+        │               │               │
+        └───────────────┼───────────────┘
+                        ▼
+                    Tool Layer
+                        │
+        ┌───────────────┼───────────────┐
+        ▼               ▼               ▼
+    CityService    EdgeService    ScheduleService
+                        │
+                        ▼
+                  JSON Knowledge Base
+
+** Services handles data access.
+** Tools bridge between the agents and the business logic.
+
+Building the service layer phase has one objective i.e convert the raw json files into the python objectsthat the rest of teh application use.
+
+                    JSON Files
+                        │
+                        ▼
+                 BaseService
+                        │
+        ┌───────────────┼────────────────┐
+        ▼               ▼                ▼
+   CityService     EdgeService     ScheduleService
+        │               │                │
+        └───────────────┼────────────────┘
+                        ▼
+                     Tools
+                        ▼
+                     Agents
+
+Responsibilities of BaseService
+
+It should only do one thing:
+
+Load data from disk safely.
+
+It should NOT
+
+Search cities ❌
+Find routes ❌
+Calculate paths ❌
+Build journeys ❌
+
+Those belong to other services.
+
+Remember the Single Responsibility Principle (SRP).
+
+
+                 UI / CLI
+                     │
+                     ▼
+          Agent Framework Layer
+      ┌─────────┬─────────┬─────────┐
+      │Google ADK│ CrewAI │ AutoGen │
+      └─────────┴─────────┴─────────┘
+                     │
+                     ▼
+               Tool Layer
+                     │
+                     ▼
+             Business Services
+                     │
+                     ▼
+          Graph Algorithms
+                     │
+                     ▼
+              Data Providers    

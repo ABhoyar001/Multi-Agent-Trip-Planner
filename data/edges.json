@@ -1,0 +1,247 @@
+[
+  {
+    "route_id": "R001",
+    "source": "C001",
+    "destination": "C002",
+    "distance_km": 150,
+    "available_transport": ["Car", "Bus", "Train"]
+  },
+  {
+    "route_id": "R002",
+    "source": "C001",
+    "destination": "C004",
+    "distance_km": 167,
+    "available_transport": ["Car", "Bus"]
+  },
+  {
+    "route_id": "R003",
+    "source": "C001",
+    "destination": "C008",
+    "distance_km": 530,
+    "available_transport": ["Car", "Bus", "Train"]
+  },
+  {
+    "route_id": "R004",
+    "source": "C001",
+    "destination": "C009",
+    "distance_km": 285,
+    "available_transport": ["Car", "Bus", "Train"]
+  },
+  {
+    "route_id": "R005",
+    "source": "C001",
+    "destination": "C018",
+    "distance_km": 590,
+    "available_transport": ["Car", "Bus", "Train", "Flight"]
+  },
+  {
+    "route_id": "R006",
+    "source": "C001",
+    "destination": "C006",
+    "distance_km": 1415,
+    "available_transport": ["Train", "Flight"]
+  },
+  {
+    "route_id": "R007",
+    "source": "C002",
+    "destination": "C004",
+    "distance_km": 210,
+    "available_transport": ["Car", "Bus"]
+  },
+  {
+    "route_id": "R008",
+    "source": "C002",
+    "destination": "C005",
+    "distance_km": 235,
+    "available_transport": ["Car", "Bus", "Train"]
+  },
+  {
+    "route_id": "R009",
+    "source": "C002",
+    "destination": "C012",
+    "distance_km": 560,
+    "available_transport": ["Bus", "Train", "Flight"]
+  },
+  {
+    "route_id": "R010",
+    "source": "C002",
+    "destination": "C013",
+    "distance_km": 840,
+    "available_transport": ["Bus", "Train", "Flight"]
+  },
+  {
+    "route_id": "R011",
+    "source": "C003",
+    "destination": "C011",
+    "distance_km": 350,
+    "available_transport": ["Car", "Bus", "Train"]
+  },
+  {
+    "route_id": "R012",
+    "source": "C003",
+    "destination": "C010",
+    "distance_km": 450,
+    "available_transport": ["Bus", "Train"]
+  },
+  {
+    "route_id": "R013",
+    "source": "C003",
+    "destination": "C016",
+    "distance_km": 700,
+    "available_transport": ["Train", "Flight"]
+  },
+  {
+    "route_id": "R014",
+    "source": "C004",
+    "destination": "C008",
+    "distance_km": 320,
+    "available_transport": ["Car", "Bus", "Train"]
+  },
+  {
+    "route_id": "R015",
+    "source": "C005",
+    "destination": "C012",
+    "distance_km": 560,
+    "available_transport": ["Bus", "Train"]
+  },
+  {
+    "route_id": "R016",
+    "source": "C006",
+    "destination": "C007",
+    "distance_km": 280,
+    "available_transport": ["Car", "Bus", "Train"]
+  },
+  {
+    "route_id": "R017",
+    "source": "C006",
+    "destination": "C016",
+    "distance_km": 555,
+    "available_transport": ["Bus", "Train", "Flight"]
+  },
+  {
+    "route_id": "R018",
+    "source": "C006",
+    "destination": "C017",
+    "distance_km": 820,
+    "available_transport": ["Train", "Flight"]
+  },
+  {
+    "route_id": "R019",
+    "source": "C006",
+    "destination": "C019",
+    "distance_km": 1015,
+    "available_transport": ["Flight", "Bus"]
+  },
+  {
+    "route_id": "R020",
+    "source": "C006",
+    "destination": "C020",
+    "distance_km": 810,
+    "available_transport": ["Flight", "Train", "Bus"]
+  },
+  {
+    "route_id": "R021",
+    "source": "C007",
+    "destination": "C008",
+    "distance_km": 660,
+    "available_transport": ["Bus", "Train"]
+  },
+  {
+    "route_id": "R022",
+    "source": "C008",
+    "destination": "C009",
+    "distance_km": 270,
+    "available_transport": ["Car", "Bus", "Train"]
+  },
+  {
+    "route_id": "R023",
+    "source": "C008",
+    "destination": "C010",
+    "distance_km": 400,
+    "available_transport": ["Bus", "Train"]
+  },
+  {
+    "route_id": "R024",
+    "source": "C009",
+    "destination": "C018",
+    "distance_km": 630,
+    "available_transport": ["Bus", "Train"]
+  },
+  {
+    "route_id": "R025",
+    "source": "C010",
+    "destination": "C011",
+    "distance_km": 195,
+    "available_transport": ["Car", "Bus"]
+  },
+  {
+    "route_id": "R026",
+    "source": "C010",
+    "destination": "C012",
+    "distance_km": 710,
+    "available_transport": ["Train", "Flight"]
+  },
+  {
+    "route_id": "R027",
+    "source": "C011",
+    "destination": "C016",
+    "distance_km": 590,
+    "available_transport": ["Train", "Flight"]
+  },
+  {
+    "route_id": "R028",
+    "source": "C012",
+    "destination": "C013",
+    "distance_km": 570,
+    "available_transport": ["Car", "Bus", "Train", "Flight"]
+  },
+  {
+    "route_id": "R029",
+    "source": "C013",
+    "destination": "C014",
+    "distance_km": 350,
+    "available_transport": ["Car", "Bus", "Train"]
+  },
+  {
+    "route_id": "R030",
+    "source": "C014",
+    "destination": "C015",
+    "distance_km": 1670,
+    "available_transport": ["Flight", "Train"]
+  },
+  {
+    "route_id": "R031",
+    "source": "C015",
+    "destination": "C017",
+    "distance_km": 680,
+    "available_transport": ["Train", "Flight"]
+  },
+  {
+    "route_id": "R032",
+    "source": "C016",
+    "destination": "C017",
+    "distance_km": 320,
+    "available_transport": ["Car", "Bus", "Train"]
+  },
+  {
+    "route_id": "R033",
+    "source": "C017",
+    "destination": "C019",
+    "distance_km": 1250,
+    "available_transport": ["Flight"]
+  },
+  {
+    "route_id": "R034",
+    "source": "C018",
+    "destination": "C013",
+    "distance_km": 560,
+    "available_transport": ["Bus", "Train", "Flight"]
+  },
+  {
+    "route_id": "R035",
+    "source": "C020",
+    "destination": "C019",
+    "distance_km": 420,
+    "available_transport": ["Bus", "Car"]
+  }
+]

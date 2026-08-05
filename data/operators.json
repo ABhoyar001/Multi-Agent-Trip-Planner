@@ -1,0 +1,77 @@
+[
+    {
+        "operator": "Indian Railways",
+        "mode": "Train",
+        "rating": 4.4
+    },
+    {
+        "operator": "Konkan Railway",
+        "mode": "Train",
+        "rating": 4.6
+    },
+    {
+        "operator": "Vande Bharat Express",
+        "mode": "Train",
+        "rating": 4.9
+    },
+    {
+        "operator": "MSRTC",
+        "mode": "Bus",
+        "rating": 4.1
+    },
+    {
+        "operator": "KSRTC",
+        "mode": "Bus",
+        "rating": 4.3
+    },
+    {
+        "operator": "GSRTC",
+        "mode": "Bus",
+        "rating": 4.2
+    },
+    {
+        "operator": "TSRTC",
+        "mode": "Bus",
+        "rating": 4.2
+    },
+    {
+        "operator": "UPSRTC",
+        "mode": "Bus",
+        "rating": 4.0
+    },
+    {
+        "operator": "JKSRTC",
+        "mode": "Bus",
+        "rating": 4.1
+    },
+    {
+        "operator": "Air India",
+        "mode": "Flight",
+        "rating": 4.5
+    },
+    {
+        "operator": "IndiGo",
+        "mode": "Flight",
+        "rating": 4.7
+    },
+    {
+        "operator": "Akasa Air",
+        "mode": "Flight",
+        "rating": 4.6
+    },
+    {
+        "operator": "Uber Intercity",
+        "mode": "Car",
+        "rating": 4.5
+    },
+    {
+        "operator": "Self Drive",
+        "mode": "Car",
+        "rating": 4.4
+    },
+    {
+        "operator": "ZoomCar",
+        "mode": "Car",
+        "rating": 4.5
+    }
+]

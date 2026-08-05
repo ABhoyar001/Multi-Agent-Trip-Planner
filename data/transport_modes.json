@@ -1,0 +1,34 @@
+[
+  {
+    "mode": "Car",
+    "average_speed_kmph": 75,
+    "comfort": 7,
+    "eco_score": 5,
+    "cost_factor": 3,
+    "availability": "On Demand"
+  },
+  {
+    "mode": "Bus",
+    "average_speed_kmph": 55,
+    "comfort": 5,
+    "eco_score": 7,
+    "cost_factor": 1,
+    "availability": "Scheduled"
+  },
+  {
+    "mode": "Train",
+    "average_speed_kmph": 90,
+    "comfort": 8,
+    "eco_score": 9,
+    "cost_factor": 2,
+    "availability": "Scheduled"
+  },
+  {
+    "mode": "Flight",
+    "average_speed_kmph": 700,
+    "comfort": 9,
+    "eco_score": 2,
+    "cost_factor": 5,
+    "availability": "Scheduled"
+  }
+]
